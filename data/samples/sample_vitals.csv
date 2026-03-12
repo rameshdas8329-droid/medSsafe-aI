@@ -1,0 +1,7 @@
+patient_id,timestamp,heart_rate,bp_sys,bp_dia,temperature,spo2,respiratory_rate,anomaly_score,severity,is_anomaly
+PAT-001,2024-01-01 08:00:00,72,118,78,36.5,98,16,0.12,LOW,False
+PAT-001,2024-01-01 08:05:00,75,120,80,36.6,97,15,0.15,LOW,False
+PAT-001,2024-01-01 08:10:00,78,122,82,36.7,98,17,0.18,LOW,False
+PAT-002,2024-01-01 08:00:00,85,135,88,36.8,96,18,0.45,MEDIUM,True
+PAT-002,2024-01-01 08:05:00,88,138,90,37.0,95,19,0.52,MEDIUM,True
+PAT-003,2024-01-01 08:00:00,110,160,100,38.5,92,25,0.85,HIGH,True

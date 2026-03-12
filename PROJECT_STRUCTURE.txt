@@ -1,0 +1,105 @@
+medsafe_ai/
+│
+├── 📄 .env.example                    # Environment variables template
+├── 📄 .gitignore                      # Git ignore rules
+├── 📄 CHANGELOG.md                    # Version history
+├── 📄 CONTRIBUTORS.md                 # Contribution guidelines
+├── 📄 LICENSE                         # MIT License
+├── 📄 Makefile                        # Build automation
+├── 📄 PROJECT_SUMMARY.md              # Project overview
+├── 📄 README.md                       # Main documentation
+├── 📄 quickstart.py                   # One-command setup script
+├── 📄 requirements.txt                # Python dependencies
+│
+├── 📂 app/                            # Main application
+│   ├── 📄 __init__.py
+│   ├── 📄 main.py                     # Streamlit entry point
+│   │
+│   ├── 📂 components/                 # UI components
+│   │   ├── 📄 __init__.py
+│   │   ├── 📄 alerts.py               # Alert management UI
+│   │   ├── 📄 analytics.py            # Historical analytics
+│   │   ├── 📄 dashboard.py            # Overview dashboard
+│   │   └── 📄 monitoring.py           # Real-time monitoring
+│   │
+│   └── 📂 utils/                      # Utility modules
+│       ├── 📄 __init__.py
+│       ├── 📄 anomaly_detector.py     # ML anomaly detection
+│       ├── 📄 database.py             # PostgreSQL manager
+│       ├── 📄 kafka_manager.py        # Kafka streaming
+│       ├── 📄 session_state.py        # Streamlit state
+│       ├── 📄 styles.py               # CSS styling
+│       └── 📄 vital_simulator.py      # Patient data simulation
+│
+├── 📂 api/                            # REST API
+│   └── 📄 flask_api.py                # Flask API endpoints
+│
+├── 📂 assets/                         # Static assets
+│   ├── 📂 css/                        # Stylesheets
+│   └── 📂 images/                     # Images/icons
+│
+├── 📂 config/                         # Configuration
+│   └── 📄 settings.yaml               # App configuration
+│
+├── 📂 data/                           # Data storage
+│   └── 📂 samples/
+│       ├── 📄 generated_data.csv      # Generated sample data
+│       └── 📄 sample_vitals.csv       # Sample vitals
+│
+├── 📂 database/                       # Database
+│   └── 📄 init.sql                    # Schema initialization
+│
+├── 📂 docker/                         # Docker configuration
+│   ├── 📄 Dockerfile                  # App container
+│   └── 📄 docker-compose.yml          # Full stack services
+│
+├── 📂 docs/                           # Documentation
+│   ├── 📄 API.md                      # API reference
+│   ├── 📄 ARCHITECTURE.md             # System architecture
+│   ├── 📄 DEPLOYMENT.md               # Deployment guide
+│   └── 📄 USAGE.md                    # Usage instructions
+│
+├── 📂 kafka_streaming/                # Kafka streaming
+│   ├── 📄 consumer.py                 # Kafka consumer
+│   └── 📄 producer.py                 # Kafka producer
+│
+├── 📂 ml_models/                      # ML models
+│   ├── 📂 notebooks/                  # Jupyter notebooks
+│   └── 📂 trained/                    # Trained models
+│
+├── 📂 scripts/                        # Utility scripts
+│   ├── 📄 generate_data.py            # Data generator
+│   ├── 📄 init_db.py                  # DB initialization
+│   ├── 📄 migrate.py                  # DB migrations
+│   ├── 📄 setup.sh                    # Setup script
+│   └── 📄 start.sh                    # Start script
+│
+└── 📂 tests/                          # Unit tests
+    ├── 📄 conftest.py                 # pytest configuration
+    ├── 📄 test_anomaly_detector.py    # Anomaly detector tests
+    ├── 📄 test_database.py            # Database tests
+    └── 📄 test_vital_simulator.py     # Simulator tests
+
+═══════════════════════════════════════════════════════════════
+
+STATISTICS:
+-----------
+Total Files:        45
+Total Directories:  21
+Python Files:       25
+Documentation:      8
+Configuration:      6
+Scripts:            6
+
+KEY COMPONENTS:
+---------------
+✅ Streamlit Frontend      - Interactive web interface
+✅ Kafka Streaming         - Real-time data pipeline
+✅ PostgreSQL Database     - Persistent storage
+✅ ML Anomaly Detection    - Isolation Forest + Rules
+✅ Flask REST API          - External integrations
+✅ Docker Support          - Containerized deployment
+✅ Comprehensive Tests     - pytest suite
+✅ Full Documentation      - Architecture, API, Deployment
+
+═══════════════════════════════════════════════════════════════
